@@ -1,0 +1,64 @@
+.hero {
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: 1.03fr 1fr;
+    align-items: center;
+    gap: 8px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.hero-copy { position: relative; z-index: 1; }
+.hero h1 { margin: 21px 0 25px; }
+.hero-description { font-size: 1.12rem; color: var(--muted); max-width: 535px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.hero-note { color: var(--muted); font-size: .8rem; margin-top: 28px; }
+.hero-art { position: relative; min-width: 0; }
+.hero-art img { width: 100%; height: auto; mask-image: radial-gradient(ellipse 73% 70% at center, #000 57%, transparent 100%); }
+.tech-strip { border-block: 1px solid var(--border); background: #0d101c; }
+.tech-inner { min-height: 109px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+.tech-inner > p { color: var(--muted); font-size: .87rem; max-width: 160px; }
+.tech-items { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; flex: 1; gap: 23px; max-width: 760px; }
+.tech-items span { display: flex; align-items: center; gap: 9px; color: #bdc2d4; font-weight: 650; font-size: 1.13rem; white-space: nowrap; }
+.tech-items b { color: #a995f1; font-size: 1.5rem; font-weight: 400; }
+
+.value-section { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 65px; padding-top: 30px; }
+.value-visual { aspect-ratio: 1.31; position: relative; display: grid; place-items: center; overflow: hidden; border: 1px solid #30334c; border-radius: 18px; background: radial-gradient(ellipse at center, #302454, #101323 65%); }
+.value-grid { position: absolute; inset: 0; background-image: linear-gradient(#a292ff12 1px, transparent 1px), linear-gradient(90deg, #a292ff12 1px, transparent 1px); background-size: 42px 42px; transform: perspective(350px) rotateX(35deg) scale(1.4); mask-image: radial-gradient(ellipse, black, transparent 75%); }
+.chain-block { position: absolute; z-index: 1; width: 23%; aspect-ratio: 1; display: grid; place-items: center; transform: rotate(45deg) skew(-6deg, -6deg); border: 1px solid #9b90d9; border-radius: 13%; background: linear-gradient(135deg, #7166ac99, #171b32ac); box-shadow: 12px 12px 0 #45356b88, 13px 13px 1px #7b6bad99, 0 0 37px #a180ff32, inset 0 0 22px #b6adff26; }
+.chain-block span { transform: rotate(-45deg); color: #d8caff; font-size: clamp(1.45rem, 4vw, 3rem); }
+.block-top { top: 11%; left: 38.5%; z-index: 3; }
+.block-middle { top: 35%; left: 38.5%; z-index: 2; }
+.block-bottom { top: 59%; left: 38.5%; z-index: 1; }
+.chain-line { position: absolute; width: 2px; height: 75%; left: 50%; background: linear-gradient(transparent, #c0a4ff, transparent); box-shadow: 0 0 20px #a88aff; }
+.value-copy > p:not(.eyebrow) { margin-top: 17px; color: var(--muted); }
+.value-list { list-style: none; padding: 0; margin: 23px 0 0; display: grid; gap: 20px; }
+.value-list li { display: flex; gap: 13px; align-items: flex-start; }
+.value-list li > span { display: grid; place-items: center; background: #29223f; color: #c5afff; border-radius: 50%; min-width: 24px; height: 24px; font-size: .8rem; }
+.value-list strong { font-size: .98rem; }
+.value-list p { color: var(--muted); font-size: .85rem; margin-top: 4px; }
+
+@media (max-width: 950px) {
+    .hero { min-height: 520px; }
+    .hero-description { font-size: 1rem; }
+    .value-section { gap: 36px; }
+    .tech-inner { gap: 20px; }
+    .tech-items span { font-size: .96rem; }
+}
+
+@media (max-width: 720px) {
+    .hero { grid-template-columns: 1fr; padding-block: 55px 15px; gap: 3px; }
+    .hero h1 { font-size: clamp(3.35rem, 12vw, 5.6rem); }
+    .hero-art { max-width: 480px; margin: 0 auto; }
+    .hero-note { margin-top: 21px; }
+    .tech-inner { flex-direction: column; align-items: center; justify-content: center; padding-block: 24px; gap: 16px; }
+    .tech-inner > p { max-width: initial; text-align: center; }
+    .tech-items { justify-content: center; gap: 12px 22px; }
+    .value-section { grid-template-columns: 1fr; gap: 28px; padding-top: 10px; }
+    .value-visual { max-width: 520px; }
+}
+
+@media (max-width: 390px) {
+    .hero-actions { flex-direction: column; align-items: stretch; }
+    .hero-note { font-size: .75rem; }
+}
