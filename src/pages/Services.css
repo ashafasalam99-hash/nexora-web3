@@ -1,0 +1,58 @@
+.services-hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    border-bottom: 1px solid var(--border);
+    background: radial-gradient(ellipse at 79% 60%, #231c42, transparent 50%);
+}
+.services-intro { padding-block: 43px 78px; position: relative; z-index: 1; }
+.breadcrumbs { display: flex; gap: 10px; margin-bottom: 45px; font-size: .82rem; color: var(--muted); }
+.breadcrumbs a:hover { color: var(--text); }
+.breadcrumbs span:last-child { color: var(--text); }
+.services-intro h1 { font-size: clamp(3.25rem, 6vw, 5.2rem); }
+.services-intro > p:not(.eyebrow) { color: var(--muted); font-size: 1.08rem; max-width: 520px; margin-top: 20px; }
+.services-intro > .button { margin-top: 27px; }
+.services-decoration { position: absolute; right: 4%; top: 50%; transform: translateY(-50%); width: min(40vw, 490px); aspect-ratio: 1; z-index: -1; display: grid; place-items: center; }
+.service-orbit { position: absolute; width: 80%; height: 80%; border: 1px solid #a58afc80; border-radius: 50%; box-shadow: 0 0 21px #9068ff44, inset 0 0 21px #9068ff44; }
+.service-orbit-one { transform: rotate(-45deg) scaleY(.44); }
+.service-orbit-two { transform: rotate(45deg) scaleY(.44); }
+.service-orbit-three { transform: rotate(90deg) scaleY(.44); border-color: #79def17a; }
+.services-decoration > span { font-size: 7rem; color: #c1adff; text-shadow: 0 0 30px #8565ff; }
+.services-catalogue { padding-bottom: 78px; }
+.result-count { color: var(--muted); font-size: .88rem; }
+.filters { display: flex; gap: 9px; flex-wrap: wrap; margin-bottom: 28px; }
+.filter-button { padding: 10px 17px; color: var(--muted); border: 1px solid var(--border); background: #111522; border-radius: 7px; font-size: .89rem; font-weight: 600; }
+.filter-button:hover { border-color: var(--primary); }
+.filter-button.selected { background: #b6a0ff; color: #151027; border-color: #b6a0ff; }
+.category-label { font-size: .73rem; color: var(--muted); border: 1px solid var(--border); border-radius: 20px; padding: 5px 10px; }
+.feature-list { list-style: none; margin: 0 0 25px; padding: 19px 0 0; border-top: 1px solid var(--border); align-self: stretch; display: grid; gap: 10px; }
+.feature-list li { color: #c5cada; font-size: .87rem; display: flex; align-items: center; gap: 9px; }
+.feature-list li::before { content: "✓"; font-size: .77rem; color: var(--primary); }
+.process-section { border-block: 1px solid var(--border); background: #0e111d; }
+.process-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 23px; }
+.process-step { position: relative; padding-top: 23px; border-top: 1px solid #44396a; }
+.step-number { display: inline-block; color: var(--primary); font-size: .86rem; letter-spacing: .07em; margin-bottom: 13px; }
+.process-step h3 { margin-bottom: 8px; }
+.process-step p { color: var(--muted); font-size: .91rem; }
+.faq-section { display: grid; grid-template-columns: .9fr 1.2fr; gap: 70px; padding-bottom: 20px; }
+.faq-list { border-top: 1px solid var(--border); }
+.faq-item { border-bottom: 1px solid var(--border); }
+.faq-question { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; border: none; background: transparent; color: var(--text); font-weight: 600; text-align: left; padding: 20px 0; }
+.faq-question span { color: var(--primary); font-size: 1.4rem; font-weight: 400; }
+.faq-item p { color: var(--muted); font-size: .94rem; padding-bottom: 22px; }
+
+@media (max-width: 950px) {
+    .process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .faq-section { gap: 35px; }
+}
+@media (max-width: 650px) {
+    .services-intro { padding-top: 28px; padding-bottom: 55px; }
+    .services-intro h1 { font-size: clamp(2.8rem, 11vw, 4.7rem); }
+    .breadcrumbs { margin-bottom: 32px; }
+    .services-decoration { opacity: .25; right: -15%; width: 85vw; }
+    .services-intro > p:not(.eyebrow) { font-size: .98rem; }
+    .filters { gap: 7px; margin-bottom: 22px; }
+    .filter-button { padding: 9px 12px; font-size: .82rem; }
+    .process-grid { gap: 24px 19px; }
+    .faq-section { grid-template-columns: 1fr; gap: 25px; padding-bottom: 10px; }
+}
